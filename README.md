@@ -1,4 +1,3 @@
 # git-practice
-hello
-it is me
+hello me
 whaty is new
